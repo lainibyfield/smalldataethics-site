@@ -103,7 +103,7 @@
         <div class="container">
           <p class="eyebrow">By <strong>Laini Byfield</strong></p>
           <h2>What is Small Data Ethics</h2>
-          <p class="lead">A human-scale ethics lens for data systems where people are identifiable, errors concentrate, and outcomes are personal.</p>
+          <p class="lead">Suppose a program administrator finds an incorrect record in a dataset of 100 people. One error may have little effect on the program&#8217;s reported performance. If that record is used to decide who qualifies for a benefit, it may have a much larger effect on the person it describes.</p>
           <div class="chips">
             <span class="chip">Human-scale</span><span class="chip">Identifiability</span><span class="chip">Consequences</span><span class="chip">Repair</span>
           </div>
@@ -115,7 +115,8 @@
           <span class="page-label">The definition</span>
                     <h2>Definition</h2>
           <p><strong>Small Data Ethics</strong> is the practice of collecting, analyzing, and using human-scale data with proportionality, context preservation, explainability, and repair.</p>
-          <p>It assumes the data subject can be recognized &#8212; it designs for accountability.</p>
+          <p>Was the right information collected? Was enough context kept to interpret it? Can the administrator explain how the outcome was determined? If it was wrong, who can correct it?</p>
+          <p>These questions matter when records can be linked to individuals and those individuals have little influence over how decisions are made. Even if names are removed, check whether someone could still recognize the person described.</p>
         </div>
       </section>
 
@@ -127,18 +128,18 @@
             <div class="callout">
               <span class="principle-label">Proportionality</span>
               <h3 style="margin-bottom:6px;">Collect only what is necessary.</h3>
-              <p>&#8220;Nice to have&#8221; becomes risk in small systems. Every extra field increases identifiability.</p>
+              <p>Start with what the program needs to establish. If the rule only requires confirmation that someone attended a medical appointment, what would collecting their diagnosis add? Depending on what other information is available, it could make a person easier to identify without helping anyone make the decision.</p>
               <span class="principle-label" style="margin-top:16px;">Context preservation</span>
-              <h3 style="margin-bottom:6px;">Numbers without context create false certainty.</h3>
-              <p>Document assumptions and edge cases. The metric is not the person.</p>
+              <h3 style="margin-bottom:6px;">Distinguish what happened from what was recorded.</h3>
+              <p>A missing completion record might mean someone chose not to participate, couldn&#8217;t participate, or completed the activity but wasn&#8217;t recorded. Keep enough context to tell those situations apart before using the record to determine eligibility or redesign the program.</p>
             </div>
             <div class="callout">
               <span class="principle-label">Explainability</span>
               <h3 style="margin-bottom:6px;">If you cannot explain it to the person it describes, it does not belong in high-stakes use.</h3>
-              <p>Opacity is not neutral. It concentrates power in the system operator.</p>
+              <p>The administrator should be able to reconstruct the decision from the source data, the version of the rule in effect, and what happened during processing. The person receiving the outcome needs an explanation they can understand and use.</p>
               <span class="principle-label" style="margin-top:16px;">Repair</span>
               <h3 style="margin-bottom:6px;">Design for correction, appeal, and recovery.</h3>
-              <p>Permanent digital scars are unethical in small systems. Errors must be contestable and fixable.</p>
+              <p>Decide who investigates a disputed result and who can authorize a correction. Consider what evidence the person should reasonably be asked to provide and what the organization can check itself. If one appeal reveals a processing error, look for others affected by the same error.</p>
             </div>
           </div>
         </div>
@@ -147,25 +148,25 @@
       <section class="section">
         <div class="container prose">
           <span class="page-label">Why it matters</span>
-                    <h2>Small data is not &#8220;small risk&#8221;</h2>
+                    <h2>What the overall numbers can miss</h2>
           <div class="visual-figure">
             <img src="/assets/small-data-errors-concentrate.png"
-                 alt="Two grids side by side. Left: a large grid of hundreds of navy dots where a single red dot near the bottom is nearly invisible among the mass. Right: a small 3x4 grid of navy dots where a single red dot in the center is immediately the only thing visible. The contrast illustrates how errors concentrate in small data systems where there is no averaging effect." />
-            <p class="visual-caption">In a large dataset, one error disappears. In a small one, it becomes someone&#8217;s outcome.</p>
+                 alt="Two grids of navy dots, one large and one small. Each contains a single red dot, representing one error." />
+            <p class="visual-caption">For example, one wrong record out of 100 is a 1% error rate; one out of 10 is 10%. If either error costs someone a $750 benefit, the loss to that person is the same.</p>
           </div>
           <div class="card wide" style="margin-top:24px;">
             <div class="grid-3">
               <div>
-                <span class="principle-label">Errors concentrate</span>
-                <p>There is no averaging effect. One bad join can become someone&#8217;s outcome.</p>
+                <span class="principle-label">An error can be easy to miss</span>
+                <p>One wrong record can have little effect on the overall numbers while determining one person&#8217;s outcome.</p>
               </div>
               <div>
                 <span class="principle-label">People are visible</span>
-                <p>Small-n reporting can identify individuals even when names are removed.</p>
+                <p>In a small group, someone familiar with the participants may recognize an individual from a combination of details, even without a name.</p>
               </div>
               <div>
-                <span class="principle-label">Power is sharper</span>
-                <p>Data is used by institutions. Small systems amplify the impact on individuals.</p>
+                <span class="principle-label">The organization can act</span>
+                <p>The person affected may know what the record missed but have no way to change it. The organization needs a way to hear the challenge and correct the outcome.</p>
               </div>
             </div>
           </div>
